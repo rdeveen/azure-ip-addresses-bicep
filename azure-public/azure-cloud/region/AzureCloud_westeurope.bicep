@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.westeurope'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.westeurope for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-16'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.westeurope service tag IP addresses for Public')
 @export()
@@ -441,6 +441,15 @@ var AzureCloud_westeurope = [
   '52.122.112.0/21'
   '52.123.7.0/24'
   '52.123.18.0/24'
+  '52.123.65.0/24'
+  '52.123.67.0/24'
+  '52.123.69.0/24'
+  '52.123.71.0/24'
+  '52.123.73.0/24'
+  '52.123.75.0/24'
+  '52.123.77.0/24'
+  '52.123.79.0/24'
+  '52.123.81.0/24'
   '52.123.102.0/23'
   '52.123.104.0/24'
   '52.123.126.0/24'
@@ -503,6 +512,7 @@ var AzureCloud_westeurope = [
   '57.157.57.32/28'
   '57.157.57.48/30'
   '57.163.36.0/23'
+  '57.163.112.0/23'
   '57.168.0.0/17'
   '57.168.128.0/18'
   '57.168.192.0/19'

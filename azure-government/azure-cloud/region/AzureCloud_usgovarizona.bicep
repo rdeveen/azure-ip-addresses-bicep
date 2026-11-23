@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.usgovarizona'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.usgovarizona for AzureGovernment.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-07-27'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.usgovarizona service tag IP addresses for AzureGovernment')
 @export()
@@ -108,6 +108,7 @@ var AzureCloud_usgovarizona = [
   '57.16.224.0/24'
   '57.16.226.0/24'
   '57.17.0.0/19'
+  '57.17.160.0/19'
   '62.10.130.0/23'
   '62.10.133.0/24'
   '62.10.135.0/24'

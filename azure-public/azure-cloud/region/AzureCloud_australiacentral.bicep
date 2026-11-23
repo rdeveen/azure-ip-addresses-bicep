@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.australiacentral'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.australiacentral for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-02'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.australiacentral service tag IP addresses for Public')
 @export()
@@ -45,6 +45,7 @@ var AzureCloud_australiacentral = [
   '40.90.142.96/27'
   '40.90.149.64/27'
   '40.100.59.0/26'
+  '40.100.81.0/26'
   '40.126.61.64/26'
   '48.212.34.0/24'
   '48.212.161.0/24'
@@ -72,6 +73,7 @@ var AzureCloud_australiacentral = [
   '2603:101c:0:8200::/55'
   '2603:101c:0:c200::/55'
   '2603:1046:a00:33::/64'
+  '2603:1046:a00:3a::/64'
   '2603:1061:1314::/54'
   '2603:1061:1725::/48'
   '2603:1061:2010:23::/64'

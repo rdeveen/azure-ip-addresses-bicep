@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.koreacentral'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.koreacentral for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-09'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.koreacentral service tag IP addresses for Public')
 @export()
@@ -41,6 +41,11 @@ var AzureCloud_koreacentral = [
   '9.129.196.0/23'
   '9.129.240.0/25'
   '9.129.247.96/27'
+  '9.129.255.16/28'
+  '9.129.255.32/27'
+  '9.129.255.64/28'
+  '9.129.255.96/27'
+  '9.129.255.128/28'
   '13.104.129.192/26'
   '13.104.223.128/26'
   '13.105.20.0/25'

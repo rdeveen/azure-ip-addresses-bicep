@@ -3,12 +3,13 @@
 metadata name = 'AzureArcInfrastructure.NorwayEast'
 metadata description = 'This module contains all the service tag IP addresses of AzureArcInfrastructure.NorwayEast for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-07-13'
+metadata created = '2026-11-23'
 
 @description('AzureArcInfrastructure.NorwayEast service tag IP addresses for Public')
 @export()
 var AzureArcInfrastructure_NorwayEast = [
   '4.219.23.169/32'
+  '4.219.40.40/31'
   '20.100.21.120/29'
   '20.100.21.128/31'
   '51.120.42.56/30'
@@ -18,4 +19,5 @@ var AzureArcInfrastructure_NorwayEast = [
   '51.120.213.26/32'
   '51.120.214.148/30'
   '2603:1020:e04:c::27e/128'
+  '2603:1020:e04:11::5e/127'
 ]

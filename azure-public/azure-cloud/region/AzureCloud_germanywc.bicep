@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.germanywc'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.germanywc for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-09'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.germanywc service tag IP addresses for Public')
 @export()
@@ -154,11 +154,8 @@ var AzureCloud_germanywc = [
   '57.150.218.0/23'
   '57.157.60.0/24'
   '57.157.61.0/25'
-  '57.157.61.128/27'
-  '57.157.61.160/28'
-  '57.157.61.176/29'
-  '57.157.61.184/30'
-  '57.157.61.188/31'
+  '57.157.61.128/26'
+  '57.157.61.192/31'
   '70.152.12.0/24'
   '72.144.0.0/16'
   '74.154.0.0/16'

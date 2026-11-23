@@ -3,7 +3,7 @@
 metadata name = 'Windows365'
 metadata description = 'This module contains all the service tag IP addresses of Windows365 for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-09'
+metadata created = '2026-11-23'
 
 @description('Windows365 service tag IP addresses for Public')
 @export()
@@ -28,6 +28,7 @@ var Windows365 = [
   '4.151.103.186/31'
   '4.156.6.120/31'
   '4.156.6.124/30'
+  '4.171.9.16/29'
   '4.172.219.80/28'
   '4.172.219.96/29'
   '4.172.219.104/30'

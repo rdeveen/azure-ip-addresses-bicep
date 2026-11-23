@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.brazilsouth'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.brazilsouth for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-16'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.brazilsouth service tag IP addresses for Public')
 @export()
@@ -52,6 +52,9 @@ var AzureCloud_brazilsouth = [
   '9.129.119.0/27'
   '9.129.198.0/23'
   '9.129.246.224/27'
+  '9.129.253.112/28'
+  '9.129.253.128/25'
+  '9.129.254.0/26'
   '13.105.52.80/28'
   '13.105.52.128/26'
   '20.20.57.144/28'

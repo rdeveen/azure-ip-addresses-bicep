@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.eastus'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.eastus for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-16'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.eastus service tag IP addresses for Public')
 @export()
@@ -579,7 +579,7 @@ var AzureCloud_eastus = [
   '57.157.34.0/24'
   '57.157.35.0/25'
   '57.157.35.128/27'
-  '57.157.35.160/29'
+  '57.157.35.160/28'
   '57.162.128.0/17'
   '57.163.16.0/23'
   '57.163.26.0/23'
@@ -587,6 +587,7 @@ var AzureCloud_eastus = [
   '57.163.48.0/23'
   '57.163.94.0/23'
   '57.163.100.0/23'
+  '57.163.108.0/23'
   '57.169.0.0/16'
   '57.171.85.0/24'
   '57.171.93.0/24'
@@ -676,6 +677,8 @@ var AzureCloud_eastus = [
   '145.190.179.0/24'
   '145.190.183.0/24'
   '145.190.198.0/24'
+  '145.190.206.0/24'
+  '145.190.208.0/24'
   '151.206.83.0/24'
   '151.206.84.0/24'
   '151.206.100.0/23'

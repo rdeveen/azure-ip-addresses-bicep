@@ -3,7 +3,7 @@
 metadata name = 'AzureArcInfrastructure.CentralUS'
 metadata description = 'This module contains all the service tag IP addresses of AzureArcInfrastructure.CentralUS for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-07-13'
+metadata created = '2026-11-23'
 
 @description('AzureArcInfrastructure.CentralUS service tag IP addresses for Public')
 @export()
@@ -16,6 +16,8 @@ var AzureArcInfrastructure_CentralUS = [
   '52.182.141.60/31'
   '74.249.138.70/31'
   '74.249.138.88/29'
+  '172.134.133.0/30'
   '172.202.64.0/22'
+  '2603:1030:10:30::77c/126'
   '2603:1030:13:200::/62'
 ]

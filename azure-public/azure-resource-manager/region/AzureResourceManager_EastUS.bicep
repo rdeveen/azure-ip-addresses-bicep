@@ -3,7 +3,7 @@
 metadata name = 'AzureResourceManager.EastUS'
 metadata description = 'This module contains all the service tag IP addresses of AzureResourceManager.EastUS for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-07-13'
+metadata created = '2026-11-23'
 
 @description('AzureResourceManager.EastUS service tag IP addresses for Public')
 @export()
@@ -11,6 +11,10 @@ var AzureResourceManager_EastUS = [
   '20.62.130.0/23'
   '40.71.13.224/28'
   '40.79.158.0/23'
+  '57.169.129.8/31'
+  '57.169.129.12/30'
   '2603:1030:210::180/122'
   '2603:1030:210:402::280/122'
+  '2603:1030:210:1000::84/127'
+  '2603:1030:210:1000::88/126'
 ]

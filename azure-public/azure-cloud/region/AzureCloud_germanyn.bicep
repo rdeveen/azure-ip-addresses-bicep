@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.germanyn'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.germanyn for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-09'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.germanyn service tag IP addresses for Public')
 @export()
@@ -85,6 +85,7 @@ var AzureCloud_germanyn = [
   '2603:1020:d04::/47'
   '2603:1020:d06::/48'
   '2603:1026:900:2c::/64'
+  '2603:1026:900:5c::/64'
   '2603:1026:2411::/48'
   '2603:1026:2500:34::/64'
   '2603:1026:3000:220::/59'

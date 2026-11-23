@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.eastus2euap'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.eastus2euap for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-09'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.eastus2euap service tag IP addresses for Public')
 @export()
@@ -122,6 +122,7 @@ var AzureCloud_eastus2euap = [
   '40.91.12.0/28'
   '40.91.12.32/28'
   '40.91.13.0/28'
+  '40.93.3.0/24'
   '40.93.16.0/24'
   '40.93.203.0/24'
   '40.93.204.0/22'
@@ -339,6 +340,7 @@ var AzureCloud_eastus2euap = [
   '57.157.50.104/30'
   '57.157.50.234/31'
   '57.157.50.236/30'
+  '57.157.50.248/31'
   '68.220.64.0/20'
   '68.220.80.0/21'
   '68.220.96.0/19'
@@ -587,6 +589,7 @@ var AzureCloud_eastus2euap = [
   '2603:1030:401:b1e::/64'
   '2603:1030:401:b5e::/63'
   '2603:1030:401:b60::/64'
+  '2603:1030:401:b65::/64'
   '2603:1030:405::/48'
   '2603:1030:409::/48'
   '2603:1030:40a::/64'
@@ -623,6 +626,7 @@ var AzureCloud_eastus2euap = [
   '2603:1063:2632::/48'
   '2603:1063:2830::/48'
   '2603:1063:2a30::/48'
+  '2a01:111:f403:c10a::/64'
   '2a01:111:f403:c113::/64'
   '2a01:111:f403:c937::/64'
   '2a01:111:f403:c938::/62'

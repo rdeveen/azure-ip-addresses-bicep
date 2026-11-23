@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.japaneast'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.japaneast for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-16'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.japaneast service tag IP addresses for Public')
 @export()
@@ -20,6 +20,9 @@ var AzureCloud_japaneast = [
   '9.129.120.128/27'
   '9.129.223.0/24'
   '9.129.247.160/28'
+  '9.129.255.144/28'
+  '9.129.255.160/27'
+  '9.129.255.192/26'
   '13.71.128.0/19'
   '13.73.0.0/19'
   '13.78.0.0/17'

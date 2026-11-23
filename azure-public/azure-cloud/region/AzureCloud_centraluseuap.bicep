@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.centraluseuap'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.centraluseuap for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-16'
+metadata created = '2026-11-23'
 
 @description('AzureCloud.centraluseuap service tag IP addresses for Public')
 @export()
@@ -163,8 +163,8 @@ var AzureCloud_centraluseuap = [
   '57.157.44.190/31'
   '57.157.45.16/31'
   '57.157.45.36/31'
-  '57.157.45.72/30'
-  '57.157.45.76/31'
+  '57.157.45.72/29'
+  '57.157.45.80/31'
   '57.163.8.0/23'
   '57.163.86.0/23'
   '57.173.0.0/17'
@@ -280,7 +280,8 @@ var AzureCloud_centraluseuap = [
   '2603:1030:9:89e::/64'
   '2603:1030:9:8a8::/64'
   '2603:1030:9:8ba::/63'
-  '2603:1030:9:8bc::/64'
+  '2603:1030:9:8bc::/63'
+  '2603:1030:9:8be::/64'
   '2603:1030:e::/48'
   '2603:1030:f::/60'
   '2603:1030:f:10::/62'
