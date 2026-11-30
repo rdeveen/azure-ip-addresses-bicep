@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.usgovvirginia'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.usgovvirginia for AzureGovernment.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-16'
+metadata created = '2026-11-30'
 
 @description('AzureCloud.usgovvirginia service tag IP addresses for AzureGovernment')
 @export()
@@ -114,6 +114,7 @@ var AzureCloud_usgovvirginia = [
   '57.16.112.0/24'
   '57.17.96.0/19'
   '57.17.128.0/19'
+  '57.17.192.0/19'
   '62.10.0.0/17'
   '62.10.128.0/23'
   '62.10.132.0/24'

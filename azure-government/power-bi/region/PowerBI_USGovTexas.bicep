@@ -3,7 +3,7 @@
 metadata name = 'PowerBI.USGovTexas'
 metadata description = 'This module contains all the service tag IP addresses of PowerBI.USGovTexas for AzureGovernment.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-07-13'
+metadata created = '2026-11-30'
 
 @description('PowerBI.USGovTexas service tag IP addresses for AzureGovernment')
 @export()
@@ -14,6 +14,9 @@ var PowerBI_USGovTexas = [
   '51.54.53.96/28'
   '51.54.198.16/28'
   '51.54.198.48/28'
+  '57.17.76.40/29'
+  '57.17.76.96/27'
+  '57.17.77.0/28'
   '2001:489a:3403::620/123'
   '2001:489a:3403::640/122'
 ]

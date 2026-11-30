@@ -3,7 +3,7 @@
 metadata name = 'M365ManagementActivityApi'
 metadata description = 'This module contains all the service tag IP addresses of M365ManagementActivityApi for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-08-10'
+metadata created = '2026-11-30'
 
 @description('M365ManagementActivityApi service tag IP addresses for Public')
 @export()
@@ -148,6 +148,7 @@ var M365ManagementActivityApi = [
   '48.195.98.80/28'
   '48.197.134.18/31'
   '48.197.139.180/30'
+  '48.197.166.226/31'
   '48.201.165.36/30'
   '48.201.165.48/32'
   '48.202.69.246/31'

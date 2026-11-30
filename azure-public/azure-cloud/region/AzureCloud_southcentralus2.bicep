@@ -3,13 +3,17 @@
 metadata name = 'AzureCloud.southcentralus2'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.southcentralus2 for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-23'
+metadata created = '2026-11-30'
 
 @description('AzureCloud.southcentralus2 service tag IP addresses for Public')
 @export()
 var AzureCloud_southcentralus2 = [
   '20.20.47.128/27'
   '20.20.72.0/24'
+  '20.20.73.0/26'
+  '20.20.73.64/28'
+  '20.20.73.80/29'
+  '20.20.73.88/31'
   '20.33.220.0/24'
   '20.38.29.0/24'
   '20.143.236.0/23'
@@ -38,10 +42,10 @@ var AzureCloud_southcentralus2 = [
   '2603:1030:1105::/48'
   '2603:1036:3000:220::/59'
   '2603:1037:1:220::/59'
-  '2603:1061:1012::/58'
-  '2603:1061:1012:40::/59'
-  '2603:1061:1012:60::/60'
-  '2603:1061:1012:70::/61'
+  '2603:1061:1012::/57'
+  '2603:1061:1012:80::/59'
+  '2603:1061:1012:a0::/62'
+  '2603:1061:1012:a4::/64'
   '2603:1061:1312:4c00::/54'
   '2603:1061:1747::/63'
   '2603:1063:2200:3c::/64'

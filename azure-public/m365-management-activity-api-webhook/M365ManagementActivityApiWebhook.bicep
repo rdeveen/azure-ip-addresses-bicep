@@ -3,7 +3,7 @@
 metadata name = 'M365ManagementActivityApiWebhook'
 metadata description = 'This module contains all the service tag IP addresses of M365ManagementActivityApiWebhook for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-08-10'
+metadata created = '2026-11-30'
 
 @description('M365ManagementActivityApiWebhook service tag IP addresses for Public')
 @export()
@@ -139,6 +139,7 @@ var M365ManagementActivityApiWebhook = [
   '48.195.61.172/31'
   '48.197.137.44/31'
   '48.197.139.184/30'
+  '48.197.166.228/31'
   '48.199.208.204/30'
   '48.199.208.208/28'
   '48.201.165.49/32'

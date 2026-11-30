@@ -3,11 +3,12 @@
 metadata name = 'PowerBI.ChinaNorth3'
 metadata description = 'This module contains all the service tag IP addresses of PowerBI.ChinaNorth3 for China.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-07-13'
+metadata created = '2026-11-30'
 
 @description('PowerBI.ChinaNorth3 service tag IP addresses for China')
 @export()
 var PowerBI_ChinaNorth3 = [
+  '40.72.51.16/28'
   '40.162.71.96/30'
   '40.162.71.112/29'
   '40.162.71.120/30'
