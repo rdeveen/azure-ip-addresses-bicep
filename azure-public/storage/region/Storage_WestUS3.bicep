@@ -3,7 +3,7 @@
 metadata name = 'Storage.WestUS3'
 metadata description = 'This module contains all the service tag IP addresses of Storage.WestUS3 for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-23'
+metadata created = '2026-12-14'
 
 @description('Storage.WestUS3 service tag IP addresses for Public')
 @export()
@@ -55,6 +55,7 @@ var Storage_WestUS3 = [
   '57.163.82.0/23'
   '57.163.92.0/23'
   '57.163.98.0/23'
+  '57.163.122.0/23'
   '135.130.54.0/23'
   '135.130.80.0/23'
   '135.130.86.0/24'

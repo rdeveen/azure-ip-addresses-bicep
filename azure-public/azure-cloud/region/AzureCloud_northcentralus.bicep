@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.northcentralus'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.northcentralus for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-30'
+metadata created = '2026-12-14'
 
 @description('AzureCloud.northcentralus service tag IP addresses for Public')
 @export()
@@ -202,9 +202,10 @@ var AzureCloud_northcentralus = [
   '57.157.64.0/23'
   '57.157.66.0/24'
   '57.157.67.0/25'
-  '57.157.67.128/29'
-  '57.157.67.136/30'
-  '57.157.67.140/31'
+  '57.157.67.128/26'
+  '57.157.67.192/27'
+  '57.157.67.224/29'
+  '57.163.116.0/23'
   '57.171.101.0/24'
   '57.171.112.0/24'
   '64.236.128.0/17'
@@ -332,6 +333,7 @@ var AzureCloud_northcentralus = [
   '2603:103c:5:8200::/55'
   '2603:103c:5:c200::/55'
   '2603:1061:1312:1800::/54'
+  '2603:1061:1600:b0b0::/60'
   '2603:1061:1715::/48'
   '2603:1061:2010:11::/64'
   '2603:1061:2011:11::/64'

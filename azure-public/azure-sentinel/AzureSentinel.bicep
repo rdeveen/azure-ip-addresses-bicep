@@ -3,7 +3,7 @@
 metadata name = 'AzureSentinel'
 metadata description = 'This module contains all the service tag IP addresses of AzureSentinel for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-10-26'
+metadata created = '2026-12-14'
 
 @description('AzureSentinel service tag IP addresses for Public')
 @export()
@@ -269,6 +269,11 @@ var AzureSentinel = [
   '51.53.139.88/30'
   '51.56.233.208/28'
   '51.56.233.224/27'
+  '51.57.233.109/32'
+  '51.57.235.48/28'
+  '51.57.235.64/27'
+  '51.57.235.96/30'
+  '51.57.235.100/31'
   '51.58.29.48/28'
   '51.58.56.96/27'
   '51.58.56.156/30'

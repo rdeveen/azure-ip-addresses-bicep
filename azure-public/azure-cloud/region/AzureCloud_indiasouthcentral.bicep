@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.indiasouthcentral'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.indiasouthcentral for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-10-12'
+metadata created = '2026-12-14'
 
 @description('AzureCloud.indiasouthcentral service tag IP addresses for Public')
 @export()
@@ -31,8 +31,8 @@ var AzureCloud_indiasouthcentral = [
   '57.157.92.0/24'
   '57.157.93.0/25'
   '57.157.93.128/28'
-  '57.157.93.144/30'
-  '57.157.93.148/31'
+  '57.157.93.144/29'
+  '57.157.93.152/30'
   '57.163.2.0/23'
   '135.130.87.0/24'
   '135.130.94.0/23'
@@ -59,8 +59,9 @@ var AzureCloud_indiasouthcentral = [
   '2603:1061:101b::/57'
   '2603:1061:101b:80::/58'
   '2603:1061:101b:c0::/61'
-  '2603:1061:101b:c8::/64'
+  '2603:1061:101b:c8::/62'
   '2603:1061:1310:5400::/54'
+  '2603:1061:1600:9020::/60'
   '2603:1061:1741::/48'
   '2603:1061:2010:41::/64'
   '2603:1061:2011:41::/64'

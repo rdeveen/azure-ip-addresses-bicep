@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.usstagee'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.usstagee for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-10-12'
+metadata created = '2026-12-14'
 
 @description('AzureCloud.usstagee service tag IP addresses for Public')
 @export()
@@ -90,6 +90,7 @@ var AzureCloud_usstagee = [
   '2603:1036:3000:a0::/59'
   '2603:1037:1:a0::/59'
   '2603:1061:1312:4800::/54'
+  '2603:1061:1600:b090::/60'
   '2603:1061:1700::/48'
   '2603:1061:2010:27::/64'
   '2603:1061:2011:27::/64'

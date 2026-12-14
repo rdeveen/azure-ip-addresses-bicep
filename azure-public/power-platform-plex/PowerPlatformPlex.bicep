@@ -3,7 +3,7 @@
 metadata name = 'PowerPlatformPlex'
 metadata description = 'This module contains all the service tag IP addresses of PowerPlatformPlex for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-16'
+metadata created = '2026-12-14'
 
 @description('PowerPlatformPlex service tag IP addresses for Public')
 @export()
@@ -69,6 +69,7 @@ var PowerPlatformPlex = [
   '4.226.190.128/26'
   '4.228.18.112/28'
   '4.230.161.128/25'
+  '4.230.192.0/25'
   '4.232.50.144/28'
   '4.232.53.136/29'
   '4.239.65.128/25'
@@ -78,6 +79,7 @@ var PowerPlatformPlex = [
   '4.243.44.208/29'
   '4.243.127.64/26'
   '4.243.127.128/26'
+  '4.243.202.128/25'
   '4.244.11.64/26'
   '4.247.0.128/25'
   '4.248.98.160/29'

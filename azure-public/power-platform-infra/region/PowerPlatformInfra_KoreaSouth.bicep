@@ -3,13 +3,15 @@
 metadata name = 'PowerPlatformInfra.KoreaSouth'
 metadata description = 'This module contains all the service tag IP addresses of PowerPlatformInfra.KoreaSouth for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-07-13'
+metadata created = '2026-12-14'
 
 @description('PowerPlatformInfra.KoreaSouth service tag IP addresses for Public')
 @export()
 var PowerPlatformInfra_KoreaSouth = [
   '4.243.45.128/26'
   '4.243.46.0/25'
+  '4.243.202.0/25'
+  '4.243.217.0/25'
   '52.147.113.88/29'
   '52.147.116.192/26'
   '52.147.117.0/27'

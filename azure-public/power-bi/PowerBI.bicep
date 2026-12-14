@@ -3,7 +3,7 @@
 metadata name = 'PowerBI'
 metadata description = 'This module contains all the service tag IP addresses of PowerBI for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-11-30'
+metadata created = '2026-12-14'
 
 @description('PowerBI service tag IP addresses for Public')
 @export()
@@ -444,6 +444,7 @@ var PowerBI = [
   '48.197.87.142/31'
   '48.197.89.192/30'
   '48.197.89.200/29'
+  '48.197.167.64/28'
   '48.198.92.112/28'
   '48.198.95.150/31'
   '48.198.97.240/30'

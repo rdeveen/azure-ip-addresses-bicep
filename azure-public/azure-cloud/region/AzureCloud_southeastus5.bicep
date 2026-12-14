@@ -3,7 +3,7 @@
 metadata name = 'AzureCloud.southeastus5'
 metadata description = 'This module contains all the service tag IP addresses of AzureCloud.southeastus5 for Public.'
 metadata author = 'https://github.com/rdeveen/azure-ip-addresses-bicep'
-metadata created = '2026-10-26'
+metadata created = '2026-12-14'
 
 @description('AzureCloud.southeastus5 service tag IP addresses for Public')
 @export()
@@ -49,6 +49,7 @@ var AzureCloud_southeastus5 = [
   '2603:1061:1019:130::/63'
   '2603:1061:1019:132::/64'
   '2603:1061:1312:5c00::/54'
+  '2603:1061:1600:b120::/60'
   '2603:1061:174b::/63'
   '2603:1063:2202:74::/64'
 ]
